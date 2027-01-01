@@ -1,0 +1,6 @@
+Enter temperature and precipitation for Day 1: 30 5
+Enter temperature and precipitation for Day 2: 28 3
+
+Average Temperature = 29.00 C
+Average Precipitation = 4.00 mm
+Weather Type = Sunny
