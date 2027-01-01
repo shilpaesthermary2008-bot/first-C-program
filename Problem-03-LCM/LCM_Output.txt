@@ -1,0 +1,3 @@
+Enter three numbers: 4 6 8
+
+LCM = 24
