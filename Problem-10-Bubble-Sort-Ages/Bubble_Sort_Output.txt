@@ -1,0 +1,6 @@
+Enter the number of ages: 5
+Enter the ages:
+20 45 30 60 25
+
+Ages in descending order:
+60 45 30 25 20
