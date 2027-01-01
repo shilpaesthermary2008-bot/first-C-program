@@ -1,0 +1,4 @@
+Enter the number of integers: 4
+Enter the integers:
+2 3 4 5
+Product of the numbers = 120
