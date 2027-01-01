@@ -1,0 +1,4 @@
+Enter the sum of ages: 35
+
+Alex's age = 20
+Bob's age = 15
