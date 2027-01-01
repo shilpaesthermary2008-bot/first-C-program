@@ -1,0 +1,4 @@
+Enter a string: Hello World
+
+Number of vowels = 3
+String after removing vowels = Hll Wrld
