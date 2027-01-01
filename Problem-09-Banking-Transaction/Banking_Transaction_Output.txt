@@ -1,0 +1,20 @@
+Enter opening balance: 1000
+Enter number of transactions: 4
+Enter transaction type and amount:
+D 500
+Enter transaction type and amount:
+W 200
+Enter transaction type and amount:
+W 1500
+Enter transaction type and amount:
+W 100
+
+Transaction Register
+1500.00
+1300.00
+Declined
+1200.00
+
+Closing Balance = 1200.00
+Total Deposits = 500.00
+Total Withdrawals = 300.00
